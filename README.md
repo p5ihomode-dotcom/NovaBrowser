@@ -20,8 +20,6 @@ Release: Coming soon
 
 ⸻
 
-<details>
-<summary>Русский</summary>
 
 Nova
 
@@ -35,7 +33,6 @@ Nova
 Статус: В разработке
 Релиз: Скоро
 
-</details>
 
 ⸻
 
